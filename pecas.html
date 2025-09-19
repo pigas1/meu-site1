@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loja de Bicicletas e Peças</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #A30000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #A30000;
+    }
+
+    footer {
+      background-color: #A30000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    h2 {
+      color: #A30000;
+      margin-top: 40px;
+      border-bottom: 2px solid #A30000;
+      padding-bottom: 5px;
+    }
+
+    .produtos {
+      margin-top: 20px;
+    }
+
+    .produto {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+      gap: 20px;
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .produto img {
+      width: 180px;
+      height: auto;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .produto div {
+      flex: 1;
+    }
+
+    .produto h3 {
+      margin-top: 0;
+      color: #A30000;
+    }
+
+    .quantidade {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quantidade label {
+      font-weight: normal;
+    }
+
+    .comprar-btn {
+      margin-top: 10px;
+      background-color: #A30000;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .comprar-btn:hover {
+      background-color: #A30000;
+    }
+
+    .mensagem-compra {
+      margin-top: 20px;
+      font-weight: bold;
+      color: green;
+      min-height: 24px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Loja de Bicicletas e Peças</h1>
+    <p>Escolha as peças e bicicletas que deseja comprar!</p>
+  </header>
+
+  <main>
+    <h2>Peças para Conserto de Bike</h2>
+    <section class="produtos" id="pecas-bike">
+      <div class="produto" data-nome="Pneu 26'' MTB" data-preco="79.90">
+        <img src="pneu1.jpg" alt="Pneu 26 MTB" />
+        <div>
+          <h3>Pneu 26'' MTB</h3>
+          <p>Pneu resistente para mountain bike, ideal para trilhas.</p>
+          <div class="quantidade">
+            <label for="qtd-pneu">Quantidade:</label>
+            <input type="number" id="qtd-pneu" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+
+      <div class="produto" data-nome="Câmera de Ar" data-preco="25.50">
+        <img src="cameraar.jpg" alt="Câmera de Ar" />
+        <div>
+          <h3>Câmera de Ar</h3>
+          <p>Ideal para reposição em pneus de bicicleta.</p>
+          <div class="quantidade">
+            <label for="qtd-camera">Quantidade:</label>
+            <input type="number" id="qtd-camera" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+
+      <div class="produto" data-nome="Freio a Disco" data-preco="120.00">
+        <img src="freiodisco.jpg" alt="Freio a Disco" />
+        <div>
+          <h3>Freio a Disco</h3>
+          <p>Freio a disco hidráulico para maior segurança e desempenho.</p>
+          <div class="quantidade">
+            <label for="qtd-freio">Quantidade:</label>
+            <input type="number" id="qtd-freio" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+
+      <div class="produto" data-nome="Corrente de Bike" data-preco="45.00">
+        <img src="corrente.jpg" alt="Corrente de Bike" />
+        <div>
+          <h3>Corrente de Bike</h3>
+          <p>Corrente reforçada para todos os tipos de bicicletas.</p>
+          <div class="quantidade">
+            <label for="qtd-corrente">Quantidade:</label>
+            <input type="number" id="qtd-corrente" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+    </section>
+
+    <h2>Bicicletas</h2>
+    <section class="produtos" id="bicicletas">
+      <div class="produto" data-nome="Mountain Bike Aro 29" data-preco="2500.00">
+        <img src="bike1.jpg" alt="Mountain Bike 29" />
+        <div>
+          <h3>Mountain Bike Aro 29</h3>
+          <p>Bicicleta robusta para trilhas e aventuras ao ar livre.</p>
+          <div class="quantidade">
+            <label for="qtd-mtb29">Quantidade:</label>
+            <input type="number" id="qtd-mtb29" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+
+      <div class="produto" data-nome="Bike Urbana" data-preco="1800.00">
+        <img src="bike2.jpg" alt="Bike Urbana" />
+        <div>
+          <h3>Bike Urbana</h3>
+          <p>Bicicleta leve e prática para o dia a dia na cidade.</p>
+          <div class="quantidade">
+            <label for="qtd-urbana">Quantidade:</label>
+            <input type="number" id="qtd-urbana" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+
+      <div class="produto" data-nome="Speed Road Bike" data-preco="3500.00">
+        <img src="bike3.jpg" alt="Speed Road Bike" />
+        <div>
+          <h3>Speed Road Bike</h3>
+          <p>Bicicleta de alta performance para velocidade em estradas.</p>
+          <div class="quantidade">
+            <label for="qtd-speed">Quantidade:</label>
+            <input type="number" id="qtd-speed" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+
+      <div class="produto" data-nome="BMX" data-preco="1200.00">
+        <img src="bike4.jpg" alt="BMX" />
+        <div>
+          <h3>BMX</h3>
+          <p>Bicicleta para manobras e saltos em parques urbanos.</p>
+          <div class="quantidade">
+            <label for="qtd-bmx">Quantidade:</label>
+            <input type="number" id="qtd-bmx" min="0" value="0" style="width: 60px;" />
+          </div>
+          <button class="comprar-btn">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="mensagem-compra" id="mensagemCompra"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Página desenvolvida para fins educacionais</p>
+  </footer>
+
+  <script>
+    const mensagemCompra = document.getElementById('mensagemCompra');
+
+    document.querySelectorAll('.comprar-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const produtoDiv = btn.closest('.produto');
+        const nome = produtoDiv.dataset.nome;
+        const preco = parseFloat(produtoDiv.dataset.preco);
+        const inputQtd = produtoDiv.querySelector('input[type="number"]');
+        const quantidade = parseInt(inputQtd.value);
+
+        if (quantidade > 0) {
+          const total = (preco * quantidade).toFixed(2);
+          mensagemCompra.textContent = `Você adicionou ${quantidade}x ${nome}(s) ao carrinho. Total: R$ ${total}`;
+          mensagemCompra.style.color = 'green';
+          inputQtd.value = 0; // reseta quantidade
+        } else {
+          mensagemCompra.textContent = 'Por favor, selecione uma quantidade maior que zero.';
+          mensagemCompra.style.color = 'red';
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
